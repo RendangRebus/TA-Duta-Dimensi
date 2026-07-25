@@ -1,3 +1,41 @@
+# Warehouse Management System (WMS)
+
+Aplikasi *Warehouse Management System* (WMS) berbasis web yang dirancang khusus untuk mendigitalisasi operasional departemen gudang (*warehouse*). Sistem ini dibangun untuk menggantikan proses pencatatan manual, meminimalkan *human error*, serta mempercepat dan menyinkronkan alur logistik perusahaan.
+
+## Fitur Utama
+
+- **Manajemen Barang Masuk (Incoming):** Pencatatan material masuk dengan sistem *Auto-Generate Serial Number* (S/N) berbasis tanggal.
+- **Pemrosesan Material (Split):** Pemotongan material dengan perhitungan sisa (*remnant*) presisi tanpa mengurangi saldo utama stok.
+- **Pengeluaran Material (MTF):** Pengeluaran barang secara sah melalui *Material Transfer Form* yang terintegrasi dengan deteksi duplikasi dokumen.
+- **Integrasi Barcode:** Fitur *generate*, cetak, dan *scan barcode* rak menggunakan kamera peramban (*webcam/smartphone*) untuk pelacakan *real-time*.
+- **Pelacakan & Pelaporan:** Pencatatan riwayat pergerakan barang otomatis melalui *Stock Card* dan kemudahan ekspor laporan (Excel/PDF).
+
+## Aktor Sistem
+
+1. **Admin:** Memiliki hak akses penuh untuk mengelola data *master* (supplier, pengguna), mengeksekusi alur gudang (masuk, proses, keluar), serta mencetak *barcode*.
+2. **Member:** Memiliki hak akses terbatas (*read-only*) untuk melakukan *scan barcode* rak, memantau *dashboard*, dan melihat riwayat *Stock Card* atau laporan.
+
+## Teknologi yang Digunakan
+
+- **Framework:** [Laravel](https://laravel.com/)
+- **Database:** MySQL
+- **Frontend:** HTML, CSS, JavaScript (termasuk integrasi *Barcode Scanner*)
+
+## Cara Instalasi (Local Development)
+
+Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer lokal Anda:
+
+1. **Clone repositori ini**
+   ```bash
+   git clone [https://github.com/username-anda/nama-repo-anda.git](https://github.com/username-anda/nama-repo-anda.git)
+   cd nama-repo-anda
+   composer install
+   cp .env.example .env
+   php artisan key:generate
+   php artisan migrate
+   php artisan serve
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
