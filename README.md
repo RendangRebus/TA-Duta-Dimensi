@@ -29,12 +29,24 @@ Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer lokal And
    ```bash
    git clone [https://github.com/username-anda/nama-repo-anda.git](https://github.com/username-anda/nama-repo-anda.git)
    cd nama-repo-anda
+2. **Install dependensi Composer:**
+   ```bash
    composer install
+3. **Salin file konfigurasi environment:**
+   ```bash
    cp .env.example .env
+4. **Generate kunci keamanan aplikasi:**
+   ```bash
    php artisan key:generate
+5. **Jalankan migrasi database:**
+   ```bash
    php artisan migrate
+6. **Jalankan server lokal (PHP):**
+   ```bash
    php artisan serve
-
+6. **Compile aset frontend (NPM):**
+   ```bash
+   npm run dev
 
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
